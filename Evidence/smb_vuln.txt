@@ -1,0 +1,14 @@
+# Nmap 7.991 scan initiated Thu Dec 31 23:23:21 2026 as: /usr/lib/nmap/nmap --script smb-vuln* -p 139,445 -oN smb_vuln.txt 192.168.222.129
+Nmap scan report for 192.168.222.129
+Host is up (0.00093s latency).
+
+PORT    STATE SERVICE
+139/tcp open  netbios-ssn
+445/tcp open  microsoft-ds
+
+Host script results:
+|_smb-vuln-regsvc-dos: ERROR: Script execution failed (use -d to debug)
+|_smb-vuln-ms10-061: false
+|_smb-vuln-ms10-054: false
+
+# Nmap done at Thu Dec 31 23:23:30 2026 -- 1 IP address (1 host up) scanned in 8.22 seconds

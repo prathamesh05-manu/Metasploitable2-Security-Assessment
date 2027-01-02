@@ -1,0 +1,11 @@
+TASK 6.3 - SELECTED WEB SERVER FINDINGS
+
+1. Directory Indexing Enabled (CWE-548)
+Nikto detected directory indexing in /icons/, /doc/ and /test/.
+Impact: Visitors may view directory contents and discover exposed files or internal directory structures.
+Recommendation: Disable directory indexing using Apache's Options -Indexes directive and restrict access to sensitive directories.
+
+2. PHP Configuration Information Disclosure (CWE-552)
+Nikto identified a publicly accessible /phpinfo.php page containing PHP configuration and server environment information.
+Impact: This may reveal software versions and configuration details that could assist an attacker.
+Recommendation: Remove the publicly accessible diagnostic file or restrict access to authorized administrators.

@@ -1,0 +1,24 @@
+# Passive Reconnaissance – nmap.org
+
+### Fact 1: Domain Registration Information
+WHOIS lookup provides publicly available domain registration details, including the registrar, domain creation and expiry dates, and authoritative nameservers.
+
+Potential Misuse: An attacker could use this information to understand domain ownership and gather background information for targeted reconnaissance.
+
+### Fact 2: DNS Configuration
+DNS queries reveal different records associated with nmap.org, including its IPv4 address (A), mail servers (MX), nameservers (NS), and text records (TXT).
+
+Potential Misuse: An attacker could analyze these records to identify infrastructure details and understand the domain's DNS configuration.
+
+### Fact 3: Publicly Indexed Documents
+The search query `site:nmap.org filetype:pdf` helps identify PDF documents publicly indexed by search engines under the nmap.org domain.
+
+Potential Misuse: An attacker could examine publicly accessible documents and their metadata for information that may assist further reconnaissance.
+
+### Fact 4: Certificate Transparency and Subdomains
+The crt.sh certificate transparency database provides publicly accessible records of SSL/TLS certificates associated with nmap.org, which can reveal subdomain names.
+
+Potential Misuse: An attacker could use discovered subdomains to identify additional publicly exposed services and expand the reconnaissance scope.
+
+### Conclusion
+Passive reconnaissance demonstrates how publicly available domain registration records, DNS information, indexed documents, and certificate records can provide useful information about an organization's online presence without directly interacting with or attacking its systems.

@@ -1,0 +1,22 @@
+TASK 6.5 - CHALLENGE FINDINGS
+
+1. Exposed Root Bind Shell
+Affected: Target server, port 1524/tcp
+Evidence: challenge_1524.txt
+Observation: Nmap identified the service as "bindshell Metasploitable root shell".
+Impact: An unauthenticated remote user may obtain root-level access.
+Recommendation: Disable and remove the exposed bind shell and restrict unnecessary network services.
+
+2. Unencrypted Telnet Service
+Affected: Target server, port 23/tcp
+Evidence: challenge_telnet.txt
+Observation: Nmap identified an open Linux telnetd service.
+Impact: Login credentials and session data may be exposed to network monitoring.
+Recommendation: Disable Telnet and use SSH for encrypted remote administration.
+
+3. NFS Root Directory Exported to All Hosts
+Affected: Target server, NFS service, port 2049
+Evidence: challenge_nfs.txt
+Observation: showmount reported the root directory "/" exported to "*".
+Impact: Remote clients may access exposed files and directories through the NFS export.
+Recommendation: Restrict NFS exports to trusted hosts and apply appropriate permissions.
