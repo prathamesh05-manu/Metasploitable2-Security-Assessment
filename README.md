@@ -1,4 +1,4 @@
-# 🛡️ Security Assessment - Metasploitable2
+#  Security Assessment - Metasploitable2
 
 <p align="center">
   <img src="https://img.shields.io/badge/Project-Cybersecurity%20Assessment-0A66C2?style=for-the-badge" />
@@ -13,7 +13,7 @@
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This project presents a structured cybersecurity assessment of a deliberately vulnerable **Metasploitable 2 virtual machine**, conducted using Kali Linux in an isolated virtual lab environment.
 
@@ -23,7 +23,7 @@ Multiple security tools were used to identify exposed services, outdated softwar
 
 The project follows a practical vulnerability assessment workflow, emphasizing systematic testing, accurate documentation, and responsible security practices.
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 - Perform passive reconnaissance and information gathering.
 - Identify active hosts and exposed network services.
@@ -34,7 +34,7 @@ The project follows a practical vulnerability assessment workflow, emphasizing s
 - Document findings with technical evidence and security impact.
 - Recommend appropriate mitigation and remediation measures.
 
-## 🧪 Lab Environment
+##  Lab Environment
 
 | Component | Configuration |
 |---|---|
@@ -58,7 +58,7 @@ The project follows a practical vulnerability assessment workflow, emphasizing s
 | SearchSploit | Known vulnerability and exploit research |
 | FTP / SMB Utilities | Service enumeration and configuration analysis |
 
-## ⚙️ Assessment Methodology
+##  Assessment Methodology
 
 The assessment was performed in multiple phases to ensure systematic coverage of the target environment.
 
@@ -127,7 +127,7 @@ The selected services were:
 
 ---
 
-## 🔍 Security Findings and Vulnerability Assessment
+##  Security Findings and Vulnerability Assessment
 
 The assessment resulted in six documented security findings.
 
@@ -231,7 +231,7 @@ The target system exposed a Telnet service, which does not provide encryption fo
 
 ---
 
-## 📊 Assessment Summary
+##  Assessment Summary
 
 | Assessment Metric | Result |
 |---|---|
@@ -253,14 +253,15 @@ The target system exposed a Telnet service, which does not provide encryption fo
 
 *Priorities represent the recommended remediation order for the identified lab findings, not independently assigned CVSS scores.*
 
-## 📁 Project Documentation and Evidence
+##  Project Documentation & Resources
 
-This repository contains the supporting material collected during the assessment.
+Explore the complete project documentation and supporting assessment evidence through the sections below.
 
-- **Report:** Final cybersecurity assessment report.
-- **Screenshots:** Visual evidence captured throughout the assessment.
-- **Evidence Files:** Saved Nmap scans, service enumeration results, vulnerability research, and reconnaissance outputs.
-
+| Resource | Description | Access |
+|---|---|---|
+|  **Project Report** | Complete security assessment report, findings, and remediation recommendations. | [View Report (PDF)](Project%20Report/Project%20Report%20%E2%80%93%20Security%20Assessment.pdf) |
+|  **Screenshots** | Six screenshots documenting practical assessment activities and results. | [View Screenshots](Screenshots/) |
+| **Technical Evidence** | Scan outputs, service enumeration results, and vulnerability analysis files. | [Explore Evidence](Evidence/) |
 ### Evidence Categories
 
 | Category | Supporting Files |
@@ -273,16 +274,14 @@ This repository contains the supporting material collected during the assessment
 | Vulnerability Research | `searchsploit_ftp.txt`, `searchsploit_apache.txt`, `searchsploit_samba.txt` |
 | Additional Services | `challenge_1524.txt`, `challenge_telnet.txt`, `challenge_nfs.txt`, `challenge_findings.txt` |
 | Consolidated Findings | `vulnerability_findings.txt`, `Task_4_findings` |
+### Repository Documentation
 
-## 📸 Assessment Evidence
+- [Project Report Overview](Project%20Report/README.md)
+- [Screenshot Documentation](Screenshots/README.md)
+- [Technical Evidence Index](Evidence/README.md)
 
-The `Screenshots/` directory contains the visual evidence captured during the practical assessment.
 
-The `Evidence/` directory contains the corresponding command outputs and technical findings.
-
-These materials support the observations and conclusions documented in the final report.
-
-## 💡 Key Learning Outcomes
+##  Key Learning Outcomes
 
 Through this project, practical experience was gained in:
 
@@ -296,7 +295,7 @@ Through this project, practical experience was gained in:
 - Preparing evidence-based vulnerability reports.
 - Recommending practical remediation measures.
 
-## 🏁 Conclusion
+##  Conclusion
 
 This project demonstrates a structured approach to identifying and assessing security weaknesses in a deliberately vulnerable system.
 
@@ -306,7 +305,7 @@ The findings were documented with supporting evidence and remediation recommenda
 
 ---
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 This project was conducted strictly for educational purposes in an isolated virtual lab environment using Metasploitable 2.
 
