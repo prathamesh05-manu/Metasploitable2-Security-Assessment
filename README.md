@@ -1,4 +1,4 @@
-# 🛡️ Metasploitable 2 – Cybersecurity Assessment
+# 🛡️ Security Assessment - Metasploitable2
 
 <p align="center">
   <img src="https://img.shields.io/badge/Project-Cybersecurity%20Assessment-0A66C2?style=for-the-badge" />
