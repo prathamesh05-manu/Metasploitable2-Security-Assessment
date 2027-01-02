@@ -15,14 +15,14 @@ The collection includes evidence related to:
 
 ## Available Screenshots
 
-| Screenshot | Description |
-|---|---|
-| S1.png | Assessment evidence – 1 |
-| S2.png | Assessment evidence – 2 |
-| S3.png | Assessment evidence – 3 |
-| S4.png | Assessment evidence – 4 |
-| S5.png | Assessment evidence – 5 |
-| S6.png | Assessment evidence – 6 |
+| Screenshots | Open |
+|:---:|---|
+| **S1** | [View S1](./S1.png) |
+| **S2** | [View S2](./S2.png) |
+| **S3** | [View S3](./S3.png) |
+| **S4** | [View S4](./S4.png) |
+| **S5** | [View S5](./S5.png) |
+| **S6** | [View S6](./S6.png) |
 
 *The screenshots are provided as supporting evidence for the practical security assessment.*
 
