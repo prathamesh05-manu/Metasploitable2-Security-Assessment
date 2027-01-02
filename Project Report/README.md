@@ -25,7 +25,7 @@ The assessment documents six major security findings, including an FTP backdoor 
 
 The complete report, including technical observations, supporting evidence, and remediation recommendations, is provided below.
 
-**File:** `Project Report – Security Assessment.pdf`
+**File:** **[View / Download Final Project Report](Project%20Report%20%E2%80%93%20Security%20Assessment.pdf)**
 
 ---
 
